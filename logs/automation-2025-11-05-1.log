@@ -1,0 +1,714 @@
+2025-11-05 13:15:54.336 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 13:37:08.658 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 13:37:08.929 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 13:37:20.058 [main] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 13:37:20.058 [main] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 13:37:20.077 [main] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 13:37:20.077 [main] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 13:37:20.102 [main] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 13:37:20.102 [main] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 13:37:27.167 [main] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 13:37:27.167 [main] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 13:37:53.633 [main] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 13:37:53.633 [main] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 13:37:54.597 [main] INFO  testCases.TC_LoginTest - Login verified successfully. User is on My Account page.
+2025-11-05 13:37:54.597 [main] INFO  testCases.TC_LoginTest - Login verified successfully. User is on My Account page.
+2025-11-05 13:37:54.597 [main] INFO  testCases.TC_LoginTest - ******** Finished TC_LoginTest ********
+2025-11-05 13:37:54.597 [main] INFO  testCases.TC_LoginTest - ******** Finished TC_LoginTest ********
+2025-11-05 13:37:55.159 [main] INFO  testCases.TC_LoginTest - Browser closed.
+2025-11-05 13:37:55.159 [main] INFO  testCases.TC_LoginTest - Browser closed.
+2025-11-05 13:38:02.758 [main] INFO  testCases.TC_SignupTest - Application launched successfully.
+2025-11-05 13:38:02.758 [main] INFO  testCases.TC_SignupTest - Application launched successfully.
+2025-11-05 13:38:02.760 [main] INFO  testCases.TC_SignupTest - ******** Starting TC_SignupTest *******
+2025-11-05 13:38:02.760 [main] INFO  testCases.TC_SignupTest - ******** Starting TC_SignupTest *******
+2025-11-05 13:38:02.761 [main] ERROR testCases.TC_SignupTest - Signup test failed due to exception: null
+2025-11-05 13:38:02.761 [main] ERROR testCases.TC_SignupTest - Signup test failed due to exception: null
+2025-11-05 13:38:03.392 [main] INFO  testCases.TC_SignupTest - Browser closed.
+2025-11-05 13:38:03.392 [main] INFO  testCases.TC_SignupTest - Browser closed.
+2025-11-05 13:42:18.291 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\crossBrowserTest.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 13:42:18.483 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\crossBrowserTest.xml
+
+2025-11-05 13:42:27.322 [TestNG-tests-1] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 13:42:27.322 [TestNG-tests-1] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 13:42:27.407 [TestNG-tests-1] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 13:42:27.407 [TestNG-tests-1] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 13:42:27.470 [TestNG-tests-1] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 13:42:27.470 [TestNG-tests-1] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 13:42:32.731 [TestNG-tests-1] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 13:42:32.731 [TestNG-tests-1] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 13:42:35.696 [TestNG-tests-2] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 13:42:35.696 [TestNG-tests-2] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 13:42:35.698 [TestNG-tests-2] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 13:42:35.698 [TestNG-tests-2] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 13:42:35.699 [TestNG-tests-2] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 13:42:35.699 [TestNG-tests-2] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 13:42:41.637 [TestNG-tests-2] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 13:42:41.637 [TestNG-tests-2] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 13:44:07.035 [TestNG-tests-1] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 13:44:07.035 [TestNG-tests-1] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 13:44:28.609 [TestNG-tests-2] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 13:44:28.609 [TestNG-tests-2] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 13:44:29.718 [TestNG-tests-2] ERROR testCases.TC_LoginTest - Login test failed: Tried to run command without establishing a connection
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [4a26d851-7817-4a25-992a-3f649203a1f5, findElement {value=//button[@id='headlessui-menu-button-:ru:'], using=xpath}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 137.0.2, moz:accessibilityChecks: false, moz:buildID: 20250414091429, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 15232, moz:profile: C:\Users\OBINNA~1.EZI\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 4a26d851-7817-4a25-992a-3f649203a1f5
+2025-11-05 13:44:29.718 [TestNG-tests-2] ERROR testCases.TC_LoginTest - Login test failed: Tried to run command without establishing a connection
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [4a26d851-7817-4a25-992a-3f649203a1f5, findElement {value=//button[@id='headlessui-menu-button-:ru:'], using=xpath}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 137.0.2, moz:accessibilityChecks: false, moz:buildID: 20250414091429, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 15232, moz:profile: C:\Users\OBINNA~1.EZI\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 4a26d851-7817-4a25-992a-3f649203a1f5
+2025-11-05 13:44:29.739 [TestNG-tests-1] INFO  testCases.TC_LoginTest - Browser closed.
+2025-11-05 13:44:29.739 [TestNG-tests-1] INFO  testCases.TC_LoginTest - Browser closed.
+2025-11-05 13:47:08.104 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 13:47:08.371 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 13:47:17.050 [main] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 13:47:17.050 [main] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 13:47:17.068 [main] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 13:47:17.068 [main] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 13:47:17.094 [main] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 13:47:17.094 [main] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 13:47:24.172 [main] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 13:47:24.172 [main] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 13:47:31.153 [main] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 13:47:31.153 [main] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 13:47:32.161 [main] INFO  testCases.TC_LoginTest - Login verified successfully. User is on My Account page.
+2025-11-05 13:47:32.161 [main] INFO  testCases.TC_LoginTest - Login verified successfully. User is on My Account page.
+2025-11-05 13:47:32.163 [main] INFO  testCases.TC_LoginTest - ******** Finished TC_LoginTest ********
+2025-11-05 13:47:32.163 [main] INFO  testCases.TC_LoginTest - ******** Finished TC_LoginTest ********
+2025-11-05 13:47:32.590 [main] INFO  testCases.TC_LoginTest - Browser closed.
+2025-11-05 13:47:32.590 [main] INFO  testCases.TC_LoginTest - Browser closed.
+2025-11-05 14:47:33.937 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 14:47:34.272 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 14:47:43.653 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 14:47:43.653 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 14:47:44.560 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:47:44.560 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:48:14.937 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:48:14.937 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:48:45.212 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:48:45.212 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:49:15.550 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:49:15.550 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:49:30.905 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 14:49:30.905 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 14:50:22.725 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 14:50:22.972 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 14:50:30.622 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 14:50:30.622 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 14:50:31.517 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:50:31.517 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:51:01.856 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:51:01.856 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:51:32.186 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:51:32.186 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:52:02.492 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:52:02.492 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:52:32.773 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:52:32.773 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:53:03.435 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 14:53:03.435 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 14:54:36.579 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 14:54:36.765 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 14:54:43.298 [main] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 14:54:43.298 [main] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 14:54:43.313 [main] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 14:54:43.313 [main] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 14:54:43.331 [main] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 14:54:43.331 [main] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 14:54:49.194 [main] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 14:54:49.194 [main] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 14:55:15.347 [main] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 14:55:15.347 [main] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 14:55:15.978 [main] INFO  testCases.TC_LoginTest - Login verified successfully. User is on My Account page.
+2025-11-05 14:55:15.978 [main] INFO  testCases.TC_LoginTest - Login verified successfully. User is on My Account page.
+2025-11-05 14:55:15.978 [main] INFO  testCases.TC_LoginTest - ******** Finished TC_LoginTest ********
+2025-11-05 14:55:15.978 [main] INFO  testCases.TC_LoginTest - ******** Finished TC_LoginTest ********
+2025-11-05 14:55:16.401 [main] INFO  testCases.TC_LoginTest - Browser closed.
+2025-11-05 14:55:16.401 [main] INFO  testCases.TC_LoginTest - Browser closed.
+2025-11-05 14:56:20.239 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 14:56:20.401 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 14:56:27.296 [main] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 14:56:27.296 [main] INFO  testCases.TC_LoginTest - Application launched successfully.
+2025-11-05 14:56:27.311 [main] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 14:56:27.311 [main] INFO  testCases.TC_LoginTest - ******** Starting TC_LoginTest ********
+2025-11-05 14:56:27.333 [main] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 14:56:27.333 [main] INFO  testCases.TC_LoginTest - Login Page loaded.
+2025-11-05 14:56:33.150 [main] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 14:56:33.150 [main] INFO  testCases.TC_LoginTest - Popup closed successfully.
+2025-11-05 14:56:41.832 [main] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 14:56:41.832 [main] INFO  testCases.TC_LoginTest - Submitted login credentials.
+2025-11-05 14:56:42.764 [main] INFO  testCases.TC_LoginTest - Login verified successfully. User is on My Account page.
+2025-11-05 14:56:42.764 [main] INFO  testCases.TC_LoginTest - Login verified successfully. User is on My Account page.
+2025-11-05 14:56:42.764 [main] INFO  testCases.TC_LoginTest - ******** Finished TC_LoginTest ********
+2025-11-05 14:56:42.764 [main] INFO  testCases.TC_LoginTest - ******** Finished TC_LoginTest ********
+2025-11-05 14:56:43.491 [main] INFO  testCases.TC_LoginTest - Browser closed.
+2025-11-05 14:56:43.491 [main] INFO  testCases.TC_LoginTest - Browser closed.
+2025-11-05 14:58:00.417 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 14:58:00.587 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 14:58:06.681 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 14:58:06.681 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 14:58:07.464 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:58:07.464 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:58:37.874 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:58:37.874 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:59:08.182 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:59:08.182 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:59:38.455 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 14:59:38.455 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:00:08.776 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:00:08.776 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:00:39.432 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 15:00:39.432 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 15:51:18.796 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 15:51:19.067 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 15:51:30.826 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 15:51:30.826 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 15:51:31.787 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:51:31.787 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:52:02.246 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:52:02.246 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:52:32.623 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:52:32.623 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:53:02.961 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:53:02.961 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:53:33.380 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:53:33.380 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 15:54:04.106 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 15:54:04.106 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:05:33.741 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 16:05:34.099 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 16:05:49.175 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:05:49.175 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:05:50.109 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:05:50.109 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:07:05.387 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:07:05.387 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:07:06.017 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after test case
+2025-11-05 16:07:06.017 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after test case
+2025-11-05 16:07:06.020 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:07:06.020 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:07:56.375 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:07:56.375 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:08:46.668 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:08:46.668 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:09:37.130 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:09:37.130 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:10:28.229 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:10:28.229 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:14:10.831 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 16:14:11.128 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 16:14:17.824 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:14:17.824 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:14:18.590 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:14:18.590 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:14:37.218 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:14:37.218 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:14:37.836 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after test case
+2025-11-05 16:14:37.836 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after test case
+2025-11-05 16:14:37.836 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:14:37.836 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:15:28.215 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:15:28.215 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:16:18.718 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:16:18.718 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:17:09.108 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:17:09.108 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:17:59.940 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:17:59.940 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:18:32.352 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 16:18:32.611 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 16:18:40.283 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:18:40.283 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:18:41.176 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:18:41.176 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:21:00.059 [main] INFO  testCases.TC_LoginTestDDT - Login error shown: 
+2025-11-05 16:21:00.059 [main] INFO  testCases.TC_LoginTestDDT - Login error shown: 
+2025-11-05 16:21:20.329 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:21:20.329 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:22:10.669 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:22:10.669 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:22:38.089 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:22:38.089 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:23:06.009 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 16:23:06.287 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 16:23:16.108 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:23:16.108 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:23:17.017 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:23:17.017 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:23:36.752 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:23:36.752 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:23:37.440 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after test case
+2025-11-05 16:23:37.440 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after test case
+2025-11-05 16:23:37.444 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:23:37.444 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:24:27.816 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:24:27.816 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:25:18.211 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:25:18.211 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:26:08.530 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:26:08.530 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:26:59.395 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:26:59.395 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:30:34.018 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 16:30:34.325 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 16:30:41.742 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:30:41.742 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:30:48.466 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:30:48.466 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:30:48.473 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:30:48.473 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:32:47.296 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after valid login test.
+2025-11-05 16:32:47.296 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after valid login test.
+2025-11-05 16:32:47.317 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:32:47.317 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:33:14.153 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:33:14.153 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:33:14.157 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:33:14.157 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:33:54.012 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:33:54.012 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:33:54.013 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:33:54.013 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:34:33.133 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:34:33.133 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:34:33.134 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:34:33.134 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:35:11.299 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:35:11.299 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:35:11.300 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:35:11.300 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:35:43.172 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:35:43.172 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:39:28.749 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 16:40:26.018 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 16:40:26.200 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 16:40:33.910 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:40:33.910 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 16:40:40.690 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:40:40.690 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:40:40.699 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:40:40.699 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:41:08.141 [main] INFO  testCases.TC_LoginTestDDT - Login modal opened successfully.
+2025-11-05 16:41:08.141 [main] INFO  testCases.TC_LoginTestDDT - Login modal opened successfully.
+2025-11-05 16:41:09.269 [main] INFO  testCases.TC_LoginTestDDT - Entered email: ezirimobinna@gmail.com
+2025-11-05 16:41:09.269 [main] INFO  testCases.TC_LoginTestDDT - Entered email: ezirimobinna@gmail.com
+2025-11-05 16:41:09.349 [main] INFO  testCases.TC_LoginTestDDT - Entered password: (hidden)
+2025-11-05 16:41:09.349 [main] INFO  testCases.TC_LoginTestDDT - Entered password: (hidden)
+2025-11-05 16:41:09.468 [main] INFO  testCases.TC_LoginTestDDT - Clicked login button.
+2025-11-05 16:41:09.468 [main] INFO  testCases.TC_LoginTestDDT - Clicked login button.
+2025-11-05 16:41:11.150 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after valid login test.
+2025-11-05 16:41:11.150 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after valid login test.
+2025-11-05 16:41:11.151 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:41:11.151 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:41:17.067 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:41:17.067 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:41:17.069 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:41:17.069 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:41:18.648 [main] INFO  testCases.TC_LoginTestDDT - Login modal opened successfully.
+2025-11-05 16:41:18.648 [main] INFO  testCases.TC_LoginTestDDT - Login modal opened successfully.
+2025-11-05 16:41:19.741 [main] INFO  testCases.TC_LoginTestDDT - Entered email: ezirimisaac378@gmail.com
+2025-11-05 16:41:19.741 [main] INFO  testCases.TC_LoginTestDDT - Entered email: ezirimisaac378@gmail.com
+2025-11-05 16:41:19.799 [main] INFO  testCases.TC_LoginTestDDT - Entered password: (hidden)
+2025-11-05 16:41:19.799 [main] INFO  testCases.TC_LoginTestDDT - Entered password: (hidden)
+2025-11-05 16:41:19.880 [main] INFO  testCases.TC_LoginTestDDT - Clicked login button.
+2025-11-05 16:41:19.880 [main] INFO  testCases.TC_LoginTestDDT - Clicked login button.
+2025-11-05 16:41:40.655 [main] INFO  testCases.TC_LoginTestDDT - Login error shown: 
+2025-11-05 16:41:40.655 [main] INFO  testCases.TC_LoginTestDDT - Login error shown: 
+2025-11-05 16:41:40.655 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:41:40.655 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:41:48.502 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:41:48.502 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:41:48.504 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:41:48.504 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:41:49.759 [main] INFO  testCases.TC_LoginTestDDT - Login modal opened successfully.
+2025-11-05 16:41:49.759 [main] INFO  testCases.TC_LoginTestDDT - Login modal opened successfully.
+2025-11-05 16:41:50.856 [main] INFO  testCases.TC_LoginTestDDT - Entered email: ezirimobinna@gmail.com
+2025-11-05 16:41:50.856 [main] INFO  testCases.TC_LoginTestDDT - Entered email: ezirimobinna@gmail.com
+2025-11-05 16:41:50.934 [main] INFO  testCases.TC_LoginTestDDT - Entered password: (hidden)
+2025-11-05 16:41:50.934 [main] INFO  testCases.TC_LoginTestDDT - Entered password: (hidden)
+2025-11-05 16:41:51.033 [main] INFO  testCases.TC_LoginTestDDT - Clicked login button.
+2025-11-05 16:41:51.033 [main] INFO  testCases.TC_LoginTestDDT - Clicked login button.
+2025-11-05 16:42:11.773 [main] INFO  testCases.TC_LoginTestDDT - Login error shown: 
+2025-11-05 16:42:11.773 [main] INFO  testCases.TC_LoginTestDDT - Login error shown: 
+2025-11-05 16:42:11.773 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:42:11.773 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 16:42:18.504 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:42:18.504 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:42:18.505 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:42:18.505 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:42:19.217 [main] INFO  testCases.TC_LoginTestDDT - Login modal opened successfully.
+2025-11-05 16:42:19.217 [main] INFO  testCases.TC_LoginTestDDT - Login modal opened successfully.
+2025-11-05 16:42:20.302 [main] INFO  testCases.TC_LoginTestDDT - Entered email: ezirimisaac378@gmail.com
+2025-11-05 16:42:20.302 [main] INFO  testCases.TC_LoginTestDDT - Entered email: ezirimisaac378@gmail.com
+2025-11-05 16:42:20.360 [main] INFO  testCases.TC_LoginTestDDT - Entered password: (hidden)
+2025-11-05 16:42:20.360 [main] INFO  testCases.TC_LoginTestDDT - Entered password: (hidden)
+2025-11-05 16:42:20.448 [main] INFO  testCases.TC_LoginTestDDT - Clicked login button.
+2025-11-05 16:42:20.448 [main] INFO  testCases.TC_LoginTestDDT - Clicked login button.
+2025-11-05 16:42:41.260 [main] INFO  testCases.TC_LoginTestDDT - Login error shown: 
+2025-11-05 16:42:41.260 [main] INFO  testCases.TC_LoginTestDDT - Login error shown: 
+2025-11-05 16:42:47.865 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:42:47.865 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully before test iteration.
+2025-11-05 16:42:47.866 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:42:47.866 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 16:42:48.856 [main] INFO  testCases.TC_LoginTestDDT - Login modal opened successfully.
+2025-11-05 16:42:48.856 [main] INFO  testCases.TC_LoginTestDDT - Login modal opened successfully.
+2025-11-05 16:43:01.848 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 16:43:01.848 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 20:59:25.345 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 20:59:25.989 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 21:00:36.227 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 21:00:36.227 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 21:00:39.147 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:00:39.147 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:01:19.970 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:01:19.970 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:02:00.603 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:02:00.603 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:02:41.267 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:02:41.267 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:03:21.932 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:03:21.932 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:04:04.724 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 21:04:04.724 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 21:09:19.308 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 21:09:19.988 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 21:10:27.569 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 21:10:27.569 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 21:10:29.619 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:10:29.619 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:11:10.262 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:11:10.262 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:11:51.013 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:11:51.013 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:12:31.547 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:12:31.547 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:13:12.136 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:13:12.136 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:13:53.813 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 21:13:53.813 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 21:47:59.450 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 21:48:00.052 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 21:48:55.745 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 21:48:55.745 [main] INFO  testCases.TC_LoginTestDDT - Application launched successfully.
+2025-11-05 21:48:59.126 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:48:59.126 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:48:59.181 [main] INFO  testCases.TC_LoginTestDDT - Login Page initialized.
+2025-11-05 21:48:59.181 [main] INFO  testCases.TC_LoginTestDDT - Login Page initialized.
+2025-11-05 21:49:04.374 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully (if any was present).
+2025-11-05 21:49:04.374 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully (if any was present).
+2025-11-05 21:49:19.755 [main] INFO  testCases.TC_LoginTestDDT - Login button clicked.
+2025-11-05 21:49:19.755 [main] INFO  testCases.TC_LoginTestDDT - Login button clicked.
+2025-11-05 21:49:20.949 [main] INFO  testCases.TC_LoginTestDDT - Login success as expected.
+2025-11-05 21:49:20.949 [main] INFO  testCases.TC_LoginTestDDT - Login success as expected.
+2025-11-05 21:49:20.956 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 21:49:20.956 [main] INFO  testCases.TC_LoginTestDDT - ******** Finished TC_LoginTestDDT *********
+2025-11-05 21:49:21.439 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after test case.
+2025-11-05 21:49:21.439 [main] INFO  testCases.TC_LoginTestDDT - Logged out successfully after test case.
+2025-11-05 21:49:21.444 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:49:21.444 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:49:21.444 [main] INFO  testCases.TC_LoginTestDDT - Login Page initialized.
+2025-11-05 21:49:21.444 [main] INFO  testCases.TC_LoginTestDDT - Login Page initialized.
+2025-11-05 21:49:41.598 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully (if any was present).
+2025-11-05 21:49:41.598 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully (if any was present).
+2025-11-05 21:49:51.623 [main] ERROR testCases.TC_LoginTestDDT - Exception during DDT login test: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Log In']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed057d77e97be60962956d64afe3325b, findElement {value=//a[normalize-space()='Log In'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\OBINNA~1.EZI\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50460}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50460/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed057d77e97be60962956d64afe3325b
+2025-11-05 21:49:51.623 [main] ERROR testCases.TC_LoginTestDDT - Exception during DDT login test: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Log In']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed057d77e97be60962956d64afe3325b, findElement {value=//a[normalize-space()='Log In'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\OBINNA~1.EZI\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50460}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50460/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed057d77e97be60962956d64afe3325b
+2025-11-05 21:50:12.130 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:50:12.130 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:50:12.131 [main] INFO  testCases.TC_LoginTestDDT - Login Page initialized.
+2025-11-05 21:50:12.131 [main] INFO  testCases.TC_LoginTestDDT - Login Page initialized.
+2025-11-05 21:50:32.175 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully (if any was present).
+2025-11-05 21:50:32.175 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully (if any was present).
+2025-11-05 21:50:42.238 [main] ERROR testCases.TC_LoginTestDDT - Exception during DDT login test: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Log In']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed057d77e97be60962956d64afe3325b, findElement {value=//a[normalize-space()='Log In'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\OBINNA~1.EZI\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50460}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50460/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed057d77e97be60962956d64afe3325b
+2025-11-05 21:50:42.238 [main] ERROR testCases.TC_LoginTestDDT - Exception during DDT login test: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Log In']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed057d77e97be60962956d64afe3325b, findElement {value=//a[normalize-space()='Log In'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\OBINNA~1.EZI\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50460}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50460/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed057d77e97be60962956d64afe3325b
+2025-11-05 21:51:02.704 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:51:02.704 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:51:02.704 [main] INFO  testCases.TC_LoginTestDDT - Login Page initialized.
+2025-11-05 21:51:02.704 [main] INFO  testCases.TC_LoginTestDDT - Login Page initialized.
+2025-11-05 21:51:22.784 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully (if any was present).
+2025-11-05 21:51:22.784 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully (if any was present).
+2025-11-05 21:51:32.794 [main] ERROR testCases.TC_LoginTestDDT - Exception during DDT login test: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Log In']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed057d77e97be60962956d64afe3325b, findElement {value=//a[normalize-space()='Log In'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\OBINNA~1.EZI\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50460}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50460/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed057d77e97be60962956d64afe3325b
+2025-11-05 21:51:32.794 [main] ERROR testCases.TC_LoginTestDDT - Exception during DDT login test: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Log In']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed057d77e97be60962956d64afe3325b, findElement {value=//a[normalize-space()='Log In'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\OBINNA~1.EZI\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50460}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50460/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed057d77e97be60962956d64afe3325b
+2025-11-05 21:51:53.145 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:51:53.145 [main] INFO  testCases.TC_LoginTestDDT - ******** Starting TC_LoginTestDDT *********
+2025-11-05 21:51:53.146 [main] INFO  testCases.TC_LoginTestDDT - Login Page initialized.
+2025-11-05 21:51:53.146 [main] INFO  testCases.TC_LoginTestDDT - Login Page initialized.
+2025-11-05 21:52:13.232 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully (if any was present).
+2025-11-05 21:52:13.232 [main] INFO  testCases.TC_LoginTestDDT - Popup closed successfully (if any was present).
+2025-11-05 21:52:23.255 [main] ERROR testCases.TC_LoginTestDDT - Exception during DDT login test: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Log In']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed057d77e97be60962956d64afe3325b, findElement {value=//a[normalize-space()='Log In'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\OBINNA~1.EZI\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50460}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50460/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed057d77e97be60962956d64afe3325b
+2025-11-05 21:52:23.255 [main] ERROR testCases.TC_LoginTestDDT - Exception during DDT login test: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Log In']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed057d77e97be60962956d64afe3325b, findElement {value=//a[normalize-space()='Log In'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\OBINNA~1.EZI\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50460}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50460/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed057d77e97be60962956d64afe3325b
+2025-11-05 21:52:45.471 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 21:52:45.471 [main] INFO  testCases.TC_LoginTestDDT - Browser closed.
+2025-11-05 22:02:21.822 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 22:02:22.331 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 22:03:17.981 [main] INFO  testCases.TC_SignupTest - Application launched successfully.
+2025-11-05 22:03:17.981 [main] INFO  testCases.TC_SignupTest - Application launched successfully.
+2025-11-05 22:03:18.032 [main] INFO  testCases.TC_SignupTest - ******** Starting TC_SignupTest *******
+2025-11-05 22:03:18.032 [main] INFO  testCases.TC_SignupTest - ******** Starting TC_SignupTest *******
+2025-11-05 22:03:18.035 [main] ERROR testCases.TC_SignupTest - Signup test failed due to exception: null
+2025-11-05 22:03:18.035 [main] ERROR testCases.TC_SignupTest - Signup test failed due to exception: null
+2025-11-05 22:03:19.644 [main] INFO  testCases.TC_SignupTest - Browser closed.
+2025-11-05 22:03:19.644 [main] INFO  testCases.TC_SignupTest - Browser closed.
+2025-11-05 22:06:34.860 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 22:06:35.251 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 22:07:27.063 [main] INFO  testCases.TC_SignupTest - Application launched successfully.
+2025-11-05 22:07:27.063 [main] INFO  testCases.TC_SignupTest - Application launched successfully.
+2025-11-05 22:07:27.114 [main] INFO  testCases.TC_SignupTest - ******** Starting TC_SignupTest *******
+2025-11-05 22:07:27.114 [main] INFO  testCases.TC_SignupTest - ******** Starting TC_SignupTest *******
+2025-11-05 22:07:27.118 [main] ERROR testCases.TC_SignupTest - Signup test failed due to exception: null
+2025-11-05 22:07:27.118 [main] ERROR testCases.TC_SignupTest - Signup test failed due to exception: null
+2025-11-05 22:07:30.308 [main] INFO  testCases.TC_SignupTest - Browser closed.
+2025-11-05 22:07:30.308 [main] INFO  testCases.TC_SignupTest - Browser closed.
+2025-11-05 22:12:12.742 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-05 22:12:13.077 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\LifeDAO_001\master.xml
+
+2025-11-05 22:13:05.004 [main] INFO  testCases.TC_SignupTest - Application launched successfully.
+2025-11-05 22:13:05.004 [main] INFO  testCases.TC_SignupTest - Application launched successfully.
+2025-11-05 22:13:05.056 [main] INFO  testCases.TC_SignupTest - ******** Starting TC_SignupTest *******
+2025-11-05 22:13:05.056 [main] INFO  testCases.TC_SignupTest - ******** Starting TC_SignupTest *******
+2025-11-05 22:13:05.058 [main] INFO  testCases.TC_SignupTest - Creating SignupPage object...
+2025-11-05 22:13:05.058 [main] INFO  testCases.TC_SignupTest - Creating SignupPage object...
+2025-11-05 22:13:05.128 [main] INFO  testCases.TC_SignupTest - SignupPage initialized successfully.
+2025-11-05 22:13:05.128 [main] INFO  testCases.TC_SignupTest - SignupPage initialized successfully.
+2025-11-05 22:13:11.356 [main] INFO  testCases.TC_SignupTest - Popup closed successfully (if any was present).
+2025-11-05 22:13:11.356 [main] INFO  testCases.TC_SignupTest - Popup closed successfully (if any was present).
+2025-11-05 22:13:31.477 [main] ERROR testCases.TC_SignupTest - Signup test failed due to exception: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[normalize-space()='Sign Up']' (tried for 10 second(s) with 500 milliseconds interval)
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[normalize-space()='Sign Up']' (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228) ~[selenium-support-4.27.0.jar:?]
+	at pageObjects.SignupPage.clickSignup(SignupPage.java:85) ~[test-classes/:?]
+	at testCases.TC_SignupTest.verify_signup(TC_SignupTest.java:24) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134) ~[testng-7.11.0.jar:7.11.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:741) [testng-7.11.0.jar:7.11.0]
+	at org.testng.TestRunner.run(TestRunner.java:616) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.11.0.jar:7.11.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274) [testng-7.11.0.jar:7.11.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208) [testng-7.11.0.jar:7.11.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1112) [testng-7.11.0.jar:7.11.0]
+	at org.testng.TestNG.run(TestNG.java:1079) [testng-7.11.0.jar:7.11.0]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Sign Up']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [61304f8b833bf2c69bddd1978d0bbed0, findElement {value=//a[normalize-space()='Sign Up'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\OBINNA~1.EZI\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49253}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49253/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 61304f8b833bf2c69bddd1978d0bbed0
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38) ~[selenium-support-4.27.0.jar:?]
+	at jdk.proxy2/jdk.proxy2.$Proxy31.isDisplayed(Unknown Source) ~[?:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203) ~[selenium-support-4.27.0.jar:?]
+	... 28 more
+2025-11-05 22:13:31.477 [main] ERROR testCases.TC_SignupTest - Signup test failed due to exception: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[normalize-space()='Sign Up']' (tried for 10 second(s) with 500 milliseconds interval)
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[normalize-space()='Sign Up']' (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228) ~[selenium-support-4.27.0.jar:?]
+	at pageObjects.SignupPage.clickSignup(SignupPage.java:85) ~[test-classes/:?]
+	at testCases.TC_SignupTest.verify_signup(TC_SignupTest.java:24) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154) ~[testng-7.11.0.jar:7.11.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134) ~[testng-7.11.0.jar:7.11.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:741) [testng-7.11.0.jar:7.11.0]
+	at org.testng.TestRunner.run(TestRunner.java:616) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.11.0.jar:7.11.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.11.0.jar:7.11.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274) [testng-7.11.0.jar:7.11.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208) [testng-7.11.0.jar:7.11.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1112) [testng-7.11.0.jar:7.11.0]
+	at org.testng.TestNG.run(TestNG.java:1079) [testng-7.11.0.jar:7.11.0]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[normalize-space()='Sign Up']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [61304f8b833bf2c69bddd1978d0bbed0, findElement {value=//a[normalize-space()='Sign Up'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\OBINNA~1.EZI\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49253}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49253/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 61304f8b833bf2c69bddd1978d0bbed0
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362) ~[selenium-remote-driver-4.29.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38) ~[selenium-support-4.27.0.jar:?]
+	at jdk.proxy2/jdk.proxy2.$Proxy31.isDisplayed(Unknown Source) ~[?:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652) ~[selenium-support-4.27.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203) ~[selenium-support-4.27.0.jar:?]
+	... 28 more
+2025-11-05 22:13:33.119 [main] INFO  testCases.TC_SignupTest - Browser closed.
+2025-11-05 22:13:33.119 [main] INFO  testCases.TC_SignupTest - Browser closed.

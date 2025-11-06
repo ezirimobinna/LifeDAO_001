@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite" thread-count="5" parallel="tests">
+
+<listeners>
+<listener class-name="utilities.ExtentReportManager"/>
+</listeners>
+
+  <test  name="Chrome">
+  
+    <parameter name="os" value="Windows" />
+    <parameter name="browser" value="chrome" /> 
+    <classes>
+      <class name="testCases.TC_LoginTest"/> <!-- I can add as many testcase here  -->
+    </classes>
+  </test> <!-- Test -->
+  
+  <test name="Firefox">
+  
+    <parameter name="os" value="Windows" />
+    <parameter name="browser" value="firefox" /> 
+    <classes>
+      <class name="testCases.TC_LoginTest"/> <!-- I can add as many testcases here  -->
+    </classes>
+  </test> <!-- Test -->
+  
+  <test name="Edge">
+  
+    <parameter name="os" value="Windows" />
+    <parameter name="browser" value="Edge" /> 
+    <classes>
+      <class name="testCases.TC_LoginTest"/> <!-- I can add as many testcases here  -->
+    </classes>
+  </test> <!-- Test -->
+  
+  
+</suite> <!-- Suite -->

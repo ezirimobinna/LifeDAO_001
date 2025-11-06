@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<suite name="Suite">
+
+
+<listeners>
+<listener class-name="utilities.ExtentReportManager"/>
+</listeners>
+
+
+
+
+  <test thread-count="5" name="Test">
+  
+    <parameter name="os" value="Windows" />
+    <parameter name="browser" value="Chrome" /> 
+    <classes>
+    
+    <!-- I can add as many testcases here -->
+    <!-- <class name="testCases.TC_LoginTest"/> -->
+   <class name="testCases.TC_SignupTest"/> 
+   <!-- <class name="testCases.TC_LoginTestDDT"/>  --> 
+       
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
